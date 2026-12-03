@@ -106,6 +106,8 @@ configuration:
       # Bundled dependencies, maintained in ELN branch
       - ^fence-agents$
       - ^pcs$
+      # ELN data differs from Fedora, maintained in ELN branch
+      - ^appstream-data$
       # ELN placeholders
       - ^ansible-collection-redhat-leapp$
       - ^command-line-assistant$
