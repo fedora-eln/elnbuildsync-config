@@ -45,8 +45,6 @@ configuration:
       - ^libguestfs$
       # The source of /etc/dnf/dnf.conf differs between Fedora and ELN.
       - ^dnf$
-      # gnutls-fips hardcodes the exact NVR of nettle against which it is built
-      - ^nettle$
 
     exclude:
       # ELN has a separate fedora-eln-release package
