@@ -7,6 +7,8 @@ configuration:
       # The Fedora and RHEL toolchains are configured differently
       - ^binutils$
       - ^gcc$
+      - ^annobin$
+      - ^libtool$
       # Rust cannot rebuild from the Fedora version due to incompatibility
       # between the enabled build targets
       - ^rust$
@@ -158,6 +160,7 @@ configuration:
       ^llvm[0-9\.]*$: 0
       ^clang[0-9\.]*$: 1
       ^ipa$: 1001
+      ^libtool$: 1001
 components:
   autopackagelist:
     view: [ eln, eln-extensions, eln-extras ]
