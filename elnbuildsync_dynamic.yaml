@@ -113,6 +113,7 @@ configuration:
       - ^command-line-assistant$
       - ^container-tools$
       - ^flatpak-runtime-config$
+      - ^host-metering$
       - ^insights-client$
       - ^insights-core$
       - ^kpatch$
@@ -132,6 +133,7 @@ configuration:
       - ^resource-agents-sap$
       - ^resource-agents-sap-hana$
       - ^resource-agents-sap-hana-scaleout$
+      - ^rhc-advisor-collector$
       - ^rhc-playbook-verifier$
       - ^rhc-worker-playbook$
       - ^rhel-system-roles-sap$
